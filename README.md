@@ -2,7 +2,7 @@
 ## Data Engineer
 **I specialize in solving complex problems related to efficiently managing and analyzing large volumes of data.** <br>
 🌍  I'm based in Johannesburg 🇿🇦📍<br>
-📨  Contact: [phemza-phemza@hotmail.com](mailto:phemza-phemza@hotmail.com) 📧 <br>
+📨  Contact: [phemeloshanemotlhabani@gmail.com](mailto:phemeloshanemotlhabani@gmail.com) 📧 <br>
 🧠  Backend with Python and C# 💻 <br>
 🤝  I'm open to collaborating on data-intensive projects👷 <br>
 ⚡  I always forget my twin's birthday 😏 <br>
